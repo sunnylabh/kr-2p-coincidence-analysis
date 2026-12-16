@@ -6,7 +6,7 @@ E2 (x) against E3 (y), one map for the monomer runs and one for the cluster runs
     E2  0-60 eV        x axis
     E3  0-20 eV        y axis
 
-Runs at hv = 1830 eV with U_ret = +10 V (parameter table / thesis Tables 3.1 and 3.2):
+Runs at hv = 1830 eV with U_ret = +10 V (beamtime parameter table):
     monomers  006, 023, 024, 025 (CsTe), 042-046 (open face)
     clusters  009, 011, 019, 020, 021 (CsTe), 052-057 (open face)
 Not used: 005, 008, 010 (1830 eV but U_ret = -2 V).

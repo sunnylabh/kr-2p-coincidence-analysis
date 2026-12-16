@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Publication figures: the four EEEE coincidence maps of the Kr3+ -> Kr4+ decays
-(Sec. 4.2.4, Figs. 4.11-4.14), E3 (Kr3+ electron, x) against E4 (Kr4+ electron, y).
+"""Publication figures: the four EEEE coincidence maps of the Kr3+ -> Kr4+ decays,
+E3 (Kr3+ electron, x) against E4 (Kr4+ electron, y).
 
-    map  Kr2+ (E1)       Kr3+ state, E3 gate (FAC)        Fig.
-    A    3d-2            3d-1 4p-2        49.9-68.1 eV     4.11
-    B    3d-2            3d-1 4s-1 4p-1   33.4-49.2 eV     4.12
-    C    3p-1 3d-1       3d-2 4p-1        72.4-104.5 eV    4.13
-    D    3p-1 3d-1       3d-2 4s-1        57.1-86.8 eV     4.14
+    map  Kr2+ (E1)       Kr3+ state, E3 gate (FAC)
+    A    3d-2            3d-1 4p-2        49.9-68.1 eV
+    B    3d-2            3d-1 4s-1 4p-1   33.4-49.2 eV
+    C    3p-1 3d-1       3d-2 4p-1        72.4-104.5 eV
+    D    3p-1 3d-1       3d-2 4s-1        57.1-86.8 eV
 
 E1 and E2 (2p3/2 photoelectron, 145-165 eV) are gated for all events. The E3 gate is
 NOT applied to the map: the x axis extends X_MARGIN beyond the gate on both sides and
@@ -47,7 +47,7 @@ FIG_DIR = os.path.join(SCRIPT_DIR, "..", "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 # ---- data selection ----
-# All runs at hv = 1830 eV with U_ret = +10 V (parameter table / thesis Tables 3.1 and 3.2).
+# All runs at hv = 1830 eV with U_ret = +10 V (beamtime parameter table).
 # Not used: 005, 008, 010 (1830 eV but U_ret = -2 V; 005 also without the CsTe MCP).
 MONOMERS = ["006", "023", "024", "025",               # CsTe, 290-298 K
             "042", "043", "044", "045", "046"]        # open face, 298 K
@@ -130,7 +130,7 @@ TICK_FONTSIZE = 14
 
 SAVE_FIGURES = True
 FIG_DPI = 600
-OUTFILE = "EEEE_Kr4+_map_{name}_monomers+clusters"   # file name kept as in the thesis (data: monomers only)
+OUTFILE = "EEEE_Kr4+_map_{name}_monomers+clusters"   # data: monomers only
 
 
 def shade_region(ax, edges, counts, spec, orientation="vertical"):

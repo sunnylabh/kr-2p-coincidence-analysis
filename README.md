@@ -4,7 +4,6 @@ Analysis code for Kr 2p photoionisation and the following Auger cascade, measure
 magnetic-bottle time-of-flight (TOF) electron spectrometer at beamline P04 of PETRA III (DESY),
 hν = 1830 eV. Each event holds the arrival times of all detected electrons (up to 16), so the
 photoelectron and the Auger electrons of one atom can be analysed together.
-MSc thesis, University of Kassel.
 
 The code goes from the raw TDC records to calibrated kinetic energies, coincidence maps and
 gated electron spectra, and compares them with cascade calculations made with the Flexible
@@ -92,7 +91,7 @@ Settings (gates, runs, binning, colours) are constants at the top of each script
 ## Notes
 
 - `tof_to_kinetic_energy.py` reproduces the processed E, EE, EEE and EEEE arrays exactly. The
-  n ≥ 5 arrays used in the thesis were made with an earlier calibration fit; they differ from the
+  n ≥ 5 arrays used for the figures were made with an earlier calibration fit; they differ from the
   output of this script by at most 0.17 eV below 2 keV, well inside the calibration RMSE.
 - Hits at or below x0 give unphysical energies; they are kept in the arrays and removed by the
   energy gates.
