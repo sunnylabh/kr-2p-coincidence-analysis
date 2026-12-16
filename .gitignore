@@ -1,0 +1,13 @@
+data
+data/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
+._*
+hist_cache/
+figures/*.pdf
